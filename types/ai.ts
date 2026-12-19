@@ -19,6 +19,7 @@ export interface AIExplanationRequest {
 }
 
 export interface AIQuestionDto {
+  problemId?: string;
   questionText: string;
   options: string[];
   correctAnswer: string;
@@ -39,7 +40,7 @@ export interface GenerateQuestionsRequest {
   topicId: string;
   curriculumId: string;
   problemType: ProblemType;
-  difficultyType: DifficultyType;
+  difficulty: DifficultyType;
   count: number;
   saveToDatabase: boolean;
 }
